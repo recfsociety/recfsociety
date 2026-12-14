@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060d1a"/><stop offset="0.6" stop-color="#0c0820"/><stop offset="1" stop-color="#1a0726"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff2bd6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#00e5ff" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .t{font-family:'SF Mono',Menlo,Consolas,monospace}
+      .sub{font-size:20px;fill:#cfefff;opacity:0;animation:cyc 9s infinite}
+      .s2{animation-delay:3s}.s3{animation-delay:6s}
+      @keyframes cyc{0%{opacity:0;transform:translateY(6px)}4%{opacity:1;transform:none}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
+      .scan{animation:scan 4s linear infinite}
+      @keyframes scan{0%{transform:translateY(-40px)}100%{transform:translateY(240px)}}
+      .blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+      .pulse{animation:pu 2s ease-in-out infinite}@keyframes pu{50%{opacity:.35}}
+    </style>
+  </defs>
+  <rect width="1000" height="220" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="220" rx="18" fill="url(#grid)"/>
+  <rect class="scan" x="0" y="0" width="1000" height="36" fill="#00e5ff" opacity=".05"/>
+  <rect x="1.5" y="1.5" width="997" height="217" rx="17" fill="none" stroke="url(#neon)" stroke-width="2" stroke-opacity=".7"/>
+  <path d="M24 24h28M24 24v28M976 24h-28M976 24v28M24 196h28M24 196v-28M976 196h-28M976 196v-28" stroke="#00e5ff" stroke-width="3" fill="none"/>
+  <text class="t" x="60" y="62" font-size="14" fill="#39ff88" letter-spacing="3"><tspan class="pulse">●</tspan> SYSTEM ONLINE · recfsociety</text>
+  <text class="t" x="60" y="128" font-size="56" font-weight="700" fill="url(#neon)" letter-spacing="6" filter="url(#glow)">OTIMAR MOURA</text>
+  <g class="t">
+    <text class="sub s1" x="62" y="172">&gt; Consultor de implantação Soul MV · saúde digital</text>
+    <text class="sub s2" x="62" y="172">&gt; Dev de apps Android e ferramentas para macOS</text>
+    <text class="sub s3" x="62" y="172">&gt; À frente da Rec Inteligent</text>
+  </g>
+  <rect class="blink" x="62" y="182" width="12" height="3" fill="#00e5ff"/>
+  <g transform="translate(800,110)" opacity=".9">
+    <circle r="62" fill="none" stroke="#00e5ff" stroke-opacity=".25" stroke-width="1" stroke-dasharray="4 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M-48 0A48 48 0 0 1 34 -34" stroke="#ff2bd6" stroke-width="4" fill="none" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <circle r="34" fill="none" stroke="#00e5ff" stroke-width="3" filter="url(#glow)"/>
+    <text class="t" y="7" font-size="20" fill="#e9fbff" text-anchor="middle">&lt;/&gt;</text>
+  </g>
+</svg>
