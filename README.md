@@ -13,11 +13,30 @@
 
 <table>
 <tr>
-<td width="55%"><a href="https://github.com/recfsociety/hitech-hud"><img src="https://raw.githubusercontent.com/recfsociety/hitech-hud/main/docs/carro-cyber.png" alt="HiTech HUD"></a></td>
+<td width="50%"><a href="https://github.com/recfsociety/hitech-hud"><img src="https://raw.githubusercontent.com/recfsociety/hitech-hud/main/docs/carro-cyber.png" alt="HiTech HUD"></a></td>
 <td>
 <h3><a href="https://github.com/recfsociety/hitech-hud">⚡ HiTech HUD</a></h3>
 Monitor do sistema fixo na área de trabalho do macOS: CPU, RAM, temperatura, rede, speedtest e energia.<br><br>
-🖥 7 modelos visuais · 🎨 10 paletas · 📁 ícones de pasta que mostram o tamanho
+🖥 7 modelos visuais · 🎨 10 paletas · 📁 ícones de pasta que mostram o tamanho<br>
+<sub>JSX · Shell · JavaScript for Automation</sub>
+</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/recfsociety/monitor-lavouras"><img src="https://raw.githubusercontent.com/recfsociety/monitor-lavouras/main/docs/tela.png" alt="Monitor de Lavouras"></a></td>
+<td>
+<h3><a href="https://github.com/recfsociety/monitor-lavouras">🛰 Monitor de Lavouras</a></h3>
+NDVI do talhão com imagens Sentinel-2 gratuitas: mapa, curva da safra e área por classe de vigor.<br><br>
+🌱 máscara de nuvens · 📈 série temporal · 🐳 Docker (Windows, Mac, Linux)<br>
+<sub>Python · FastAPI · Rasterio · Leaflet</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://recfsociety.github.io/pomodoro-neon/"><img src="https://raw.githubusercontent.com/recfsociety/pomodoro-neon/main/assets/icone.png" width="180" alt="Pomodoro Neon"></a></td>
+<td>
+<h3><a href="https://github.com/recfsociety/pomodoro-neon">⏱ Pomodoro Neon</a></h3>
+Timer Pomodoro neon com um só código para Android, Windows, macOS e Web.<br><br>
+<a href="https://recfsociety.github.io/pomodoro-neon/">▶ Abrir no navegador</a> · <a href="https://github.com/recfsociety/pomodoro-neon/releases/latest">⬇ Baixar</a><br>
+<sub>Flutter · Dart · GitHub Actions</sub>
 </td>
 </tr>
 </table>
@@ -25,7 +44,7 @@ Monitor do sistema fixo na área de trabalho do macOS: CPU, RAM, temperatura, re
 ### 🛠 Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,php,python,flutter,dart,androidstudio,git,github,vscode,apple,linux&perline=13" alt="tecnologias">
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,php,python,fastapi,flutter,dart,androidstudio,docker,git,github,vscode,apple,linux&perline=15" alt="tecnologias">
 </p>
 <p>
   <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white">
